@@ -1,0 +1,12 @@
+import React from 'react';
+
+const Home = () => {
+    return (
+        <div style={{ backgroundColor: '#02040a', color: 'white', minHeight: '100vh', padding: '100px' }}>
+            <h1>SAFE HOME LOADED</h1>
+            <p>If you see this, the component itself is mounting. I will now add imports one by one.</p>
+        </div>
+    );
+};
+
+export default Home;

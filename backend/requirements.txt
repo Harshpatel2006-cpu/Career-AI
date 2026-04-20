@@ -1,0 +1,9 @@
+django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+spacy
+PyPDF2
+python-docx
+openai
+python-dotenv

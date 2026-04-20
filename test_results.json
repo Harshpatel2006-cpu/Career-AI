@@ -1,0 +1,16 @@
+{
+    "imports": "success",
+    "login": {
+        "status_code": 200,
+        "content": "b'{\"refresh\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc3MTk4NzAzNywiaWF0IjoxNzcxMzgyMjM3LCJqdGkiOiJkYmY3MTEwODRhNGI0M2YwYjg4OTQ0YjY4MmI5YTQ1ZSIsInVzZXJfaWQiOiIyIn0.WDlO_38ws5hbaZFXaTF3K83Fvzb_ufHh07jIO6MvN_4\",\"access\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcxNDY4NjM3LCJpYXQiOjE3NzEzODIyMzcsImp0aSI6Ijk2YTgyOTAyNDVhMzQ5NjY5ZTkyMTlmMzY2ZDE5MzhlIiwidXNlcl9pZCI6IjIifQ._7khcy-WdZZJyvQIKO4f8Gs5_B7UxSCZq1WbwL9zv0g\"}'"
+    },
+    "register": {
+        "status_code": 201,
+        "content": "b'{\"id\":3,\"username\":\"testuser_2515\",\"email\":\"testuser_2515@example.com\"}'"
+    },
+    "users": [
+        "admin",
+        "Harsh",
+        "testuser_2515"
+    ]
+}

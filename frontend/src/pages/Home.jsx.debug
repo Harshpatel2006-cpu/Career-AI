@@ -1,0 +1,12 @@
+import React from 'react';
+
+const Home = () => {
+    return (
+        <div style={{ padding: '50px', backgroundColor: '#f0f0f0', color: '#333', minHeight: '100vh' }}>
+            <h1>DEBUG: Home Page Loaded</h1>
+            <p>If you see this, the routing and basic rendering are working.</p>
+        </div>
+    );
+};
+
+export default Home;
